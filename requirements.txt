@@ -1,0 +1,9 @@
+numpy>=1.26,<3.0
+psutil>=5.9,<8.0
+pyobjc-framework-AVFoundation>=10,<13; sys_platform == "darwin"
+opencv-python>=4.12,<5.0
+ultralytics>=8.4.0,<9.0
+torch>=2.0,<3.0
+torchvision>=0.15,<1.0
+PySide6>=6.8,<6.9
+pytest>=7.4,<9.0
